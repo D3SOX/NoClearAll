@@ -6,7 +6,7 @@ at a time, and nothing else in the shade changes.
 
 ## Tested setup
 
-- Pixel 8 Pro, LineageOS 24.0 (Android 17), APatch, ReZygisk 1.0.0, Vector 2.2
+- Pixel 8 Pro, LineageOS 24.0 (Android 17, nightly 2026-12-11), Vector 2.2
 - Pixel 8 Pro, LineageOS 23.2 (Android 16), Vector 2.2
 
 The module hooks LineageOS's System UI code. Other ROMs and Android versions are untested.
